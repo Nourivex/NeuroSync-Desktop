@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Custom Theme Variables */
+:root {
+  --neon-cyan: #22d3ee;
+  --neon-cyan-glow: 0 0 20px rgba(34, 211, 238, 0.5), 0 0 40px rgba(34, 211, 238, 0.3);
+  --glass-bg: rgba(15, 23, 42, 0.7);
+  --glass-border: rgba(34, 211, 238, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #020617;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+}
+
+/* Neon glow effects */
+.neon-text {
+  text-shadow: var(--neon-cyan-glow);
+}
+
+.neon-border {
+  box-shadow: var(--neon-cyan-glow);
+}
+
+/* Code block styling override */
+pre {
+  border-radius: 8px !important;
+  margin: 0.5rem 0 !important;
+}
+
+code {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+}
